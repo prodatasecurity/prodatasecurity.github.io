@@ -59,6 +59,8 @@
   .split { display: grid; grid-template-columns: 1fr 2fr; gap: 2rem 4rem; }
   .items { display: grid; gap: 1.75rem; margin: 0; padding: 0; list-style: none; }
   .items p { margin-top: .3rem; }
+  .pair { grid-template-columns: 1fr 1fr; }
+  .after { margin-top: 2rem; }
   ol.steps { margin: 0; padding-left: 1.4rem; display: grid; gap: 1rem; max-width: 62ch; }
   ol.steps li::marker { font: 700 1.1rem var(--serif); color: var(--ink); }
   .stack > * + * { margin-top: 1rem; }
@@ -68,7 +70,7 @@
   footer { padding: 2.5rem 0 3rem; font-size: .98rem; }
   footer .wrap > * + * { margin-top: .75rem; }
   @media (max-width: 46rem) {
-    .split, .exchange { grid-template-columns: 1fr; }
+    .split, .exchange, .pair { grid-template-columns: 1fr; }
   }
 </style>
 </head>
@@ -108,15 +110,33 @@
       <h2>What we do</h2>
       <ul class="items">
         <li><h3>Official contact</h3><p>A named encarregado, published on your client's website, for individuals and for the ANPD, Brazil's data protection authority.</p></li>
+        <li><h3>Named substitute</h3><p>Appointed in writing before the service starts, to cover holidays, illness and absence.</p></li>
         <li><h3>Data subject requests</h3><p>Triage and replies in Portuguese, tracked against the legal deadlines.</p></li>
         <li><h3>Messages from the ANPD</h3><p>Received, translated and sent to you with a proposed next step.</p></li>
         <li><h3>Monthly report</h3><p>A short summary in English: requests received, replies sent and open points.</p></li>
-        <li><h3>Legal support when needed</h3><p>We work with a Brazilian partner lawyer. When a matter needs legal advice or representation, it goes to the lawyer, who is engaged separately and works independently.</p></li>
+        <li><h3>Legal support when needed</h3><p>We work with a team of partner lawyers in Brazil. When a matter needs legal advice or representation, it goes to them. They are engaged separately and work independently.</p></li>
       </ul>
     </div>
   </section>
 
   <section>
+    <div class="wrap split">
+      <h2>Extra services, when a client needs more</h2>
+      <div>
+        <ul class="items pair">
+          <li><h3>Information security</h3><p>Incident assessment and a list of actions.</p></li>
+          <li><h3>Privacy analysis</h3><p>A map of Brazilian personal data and a list of gaps.</p></li>
+          <li><h3>IT and cloud support</h3><p>Data found, exported or deleted, with a record.</p></li>
+          <li><h3>Digital forensics</h3><p>A report on cause and scope, with evidence preserved.</p></li>
+          <li><h3>Compliance audit</h3><p>Findings against the chosen standard, by an independent auditor.</p></li>
+          <li><h3>Training</h3><p>A session in Portuguese, with materials.</p></li>
+        </ul>
+        <p class="after">Available on request. We confirm the specialist, the scope and the price in writing, and start only after your client approves.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
     <div class="wrap split">
       <h2>How we work with consultancies</h2>
       <div class="stack">
@@ -127,12 +147,12 @@
           <li>We run the Brazilian side and report to you every month.</li>
         </ol>
         <p>We work by email, so every decision leaves a record.</p>
-        <p>Legal opinions and representation before courts or authorities are handled by our partner lawyer, not by the encarregado. Responsibility for compliance stays with the client as controller.</p>
+        <p>Legal opinions and representation before courts or authorities are handled by our partner lawyers, not by the encarregado. Responsibility for compliance stays with the client as controller.</p>
       </div>
     </div>
   </section>
 
-  <section class="band">
+  <section>
     <div class="wrap split">
       <h2>Who you work with</h2>
       <div class="stack">
